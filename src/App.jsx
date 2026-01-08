@@ -810,7 +810,7 @@ const PadelIndiano = () => {
             </div>
             <div>
               <h1 className="text-3xl font-bold text-gray-800">
-                Padel Indiano
+                Padel Indiano by Francis Thomas
               </h1>
               <p className="text-gray-600">Dynamic skill-based pairing</p>
             </div>
